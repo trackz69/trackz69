@@ -5,8 +5,6 @@
 
 - 🌱 I’m currently learning **Framework**
 
-- 📝 I regularly write articles on [https://nilscabourg.com/](https://nilscabourg.com/)
-
 - 📫 How to reach me **nils.cabourg@icloud.com**
 
 <h3 align="left">Connect with me:</h3>
